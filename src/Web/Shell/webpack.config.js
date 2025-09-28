@@ -57,7 +57,7 @@ module.exports = {
       name: 'shell',
       remotes: {
         catalog: 'catalog@http://localhost:3001/remoteEntry.js',
-        orders: 'orders@http://localhost:3003/remoteEntry.js',
+        orders: 'orders@http://localhost:3002/remoteEntry.js',
       },
       shared: {
         react: {

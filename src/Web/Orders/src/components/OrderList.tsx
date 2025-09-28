@@ -105,7 +105,7 @@ const OrderList: React.FC<OrderListProps> = ({
     }
   };
 
-  const filteredOrders = orders.filter((order) => {
+  const filteredOrders = (orders || []).filter((order) => {
     if (searchTerm) {
       const searchLower = searchTerm.toLowerCase();
       return (

@@ -22,7 +22,7 @@ public class AddToCartCommandHandler : IRequestHandler<AddToCartCommand, CartDto
         var customerId = CustomerId.Create(defaultCartUser)!;
         var customerOrders = await _orderRepository.GetByCustomerIdAsync(customerId);
 
-        var order = customerOrders.FirstOrDefault(o => o.Status == OrderStatus.Pending);
+        var order = customerOrders.FirstOrDefault(o => o.Status ==OrderStatus.Pending);
 
         if (order == null)
         {

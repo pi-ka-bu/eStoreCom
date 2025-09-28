@@ -10,3 +10,4 @@ c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\C
 c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\refint\Catalog.Domain.dll
 c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.pdb
 c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\ref\Catalog.Domain.dll
+C:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.sourcelink.json

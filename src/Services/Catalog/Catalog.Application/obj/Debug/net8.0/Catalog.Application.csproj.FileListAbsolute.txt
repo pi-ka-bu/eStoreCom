@@ -13,3 +13,4 @@ c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net
 c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\refint\Catalog.Application.dll
 c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.pdb
 c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\ref\Catalog.Application.dll
+C:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.sourcelink.json
