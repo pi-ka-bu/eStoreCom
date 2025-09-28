@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "3B+AAF2Ne3M=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.Domain\\Catalog.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\GS\\.nuget\\packages\\mediatr\\12.4.1\\mediatr.12.4.1.nupkg.sha512",
+    "C:\\Users\\GS\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
+    "C:\\Users\\GS\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

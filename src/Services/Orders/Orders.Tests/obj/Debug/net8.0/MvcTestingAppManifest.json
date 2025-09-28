@@ -1,0 +1,6 @@
+{
+  "Orders.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.API",
+  "Orders.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.Application",
+  "Orders.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.Domain",
+  "Orders.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.Infrastructure"
+}

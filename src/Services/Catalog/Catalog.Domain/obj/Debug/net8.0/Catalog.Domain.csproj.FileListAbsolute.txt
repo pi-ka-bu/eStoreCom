@@ -1,0 +1,12 @@
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\bin\Debug\net8.0\Catalog.Domain.deps.json
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\bin\Debug\net8.0\Catalog.Domain.dll
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\bin\Debug\net8.0\Catalog.Domain.pdb
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.csproj.AssemblyReference.cache
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.GeneratedMSBuildEditorConfig.editorconfig
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.AssemblyInfoInputs.cache
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.AssemblyInfo.cs
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.csproj.CoreCompileInputs.cache
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.dll
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\refint\Catalog.Domain.dll
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\Catalog.Domain.pdb
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Domain\obj\Debug\net8.0\ref\Catalog.Domain.dll

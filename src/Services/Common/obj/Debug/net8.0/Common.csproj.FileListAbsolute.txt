@@ -1,0 +1,12 @@
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\Common.csproj.AssemblyReference.cache
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\Common.AssemblyInfoInputs.cache
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\Common.AssemblyInfo.cs
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\Common.csproj.CoreCompileInputs.cache
+C:\Projects\tests\Sqlink_\src\Services\Common\bin\Debug\net8.0\Common.deps.json
+C:\Projects\tests\Sqlink_\src\Services\Common\bin\Debug\net8.0\Common.dll
+C:\Projects\tests\Sqlink_\src\Services\Common\bin\Debug\net8.0\Common.pdb
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\Common.dll
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\refint\Common.dll
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\Common.pdb
+C:\Projects\tests\Sqlink_\src\Services\Common\obj\Debug\net8.0\ref\Common.dll

@@ -1,0 +1,6 @@
+{
+  "eStoreCom.Orders.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.API",
+  "eStoreCom.Orders.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.Application",
+  "eStoreCom.Orders.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.Domain",
+  "eStoreCom.Orders.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Orders\\Orders.Infrastructure"
+}

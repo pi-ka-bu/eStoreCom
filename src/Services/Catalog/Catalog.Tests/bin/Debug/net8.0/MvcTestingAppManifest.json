@@ -1,0 +1,6 @@
+{
+  "eStoreCom.Catalog.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.API",
+  "eStoreCom.Catalog.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.Application",
+  "eStoreCom.Catalog.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.Domain",
+  "eStoreCom.Catalog.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.Infrastructure"
+}

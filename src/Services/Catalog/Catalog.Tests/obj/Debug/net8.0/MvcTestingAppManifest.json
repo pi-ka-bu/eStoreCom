@@ -1,0 +1,7 @@
+{
+  "Catalog.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.API",
+  "Catalog.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.Application",
+  "Catalog.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.Domain",
+  "Catalog.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Catalog\\Catalog.Infrastructure",
+  "Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Projects\\tests\\Sqlink_\\src\\Services\\Common"
+}

@@ -1,0 +1,15 @@
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\bin\Debug\net8.0\Catalog.Application.deps.json
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\bin\Debug\net8.0\Catalog.Application.dll
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\bin\Debug\net8.0\Catalog.Application.pdb
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\bin\Debug\net8.0\Catalog.Domain.dll
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\bin\Debug\net8.0\Catalog.Domain.pdb
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.csproj.AssemblyReference.cache
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.GeneratedMSBuildEditorConfig.editorconfig
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.AssemblyInfoInputs.cache
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.AssemblyInfo.cs
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.csproj.CoreCompileInputs.cache
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog..75771DFE.Up2Date
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.dll
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\refint\Catalog.Application.dll
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\Catalog.Application.pdb
+c:\Projects\tests\Sqlink_\src\Services\Catalog\Catalog.Application\obj\Debug\net8.0\ref\Catalog.Application.dll
