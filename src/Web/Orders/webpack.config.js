@@ -55,8 +55,8 @@ module.exports = {
   plugins: [
     new webpack.DefinePlugin({
       'process.env.NODE_ENV': JSON.stringify(mode),
-      'process.env.REACT_APP_CATALOG_API_URL': JSON.stringify(process.env.REACT_APP_CATALOG_API_URL || 'https://localhost:7001/api'),
-      'process.env.REACT_APP_ORDERS_API_URL': JSON.stringify(process.env.REACT_APP_ORDERS_API_URL || 'https://localhost:7002/api'),
+      'process.env.REACT_APP_CATALOG_API_URL': JSON.stringify(process.env.REACT_APP_CATALOG_API_URL || 'https://localhost:7001/api/v1'),
+      'process.env.REACT_APP_ORDERS_API_URL': JSON.stringify(process.env.REACT_APP_ORDERS_API_URL || 'https://localhost:7002/api/v1'),
     }),
     new ModuleFederationPlugin({
       name: 'orders',
@@ -69,6 +69,7 @@ module.exports = {
       },
       shared: {
         react: {
+
           singleton: true,
           requiredVersion: '^18.2.0',
           eager: true,

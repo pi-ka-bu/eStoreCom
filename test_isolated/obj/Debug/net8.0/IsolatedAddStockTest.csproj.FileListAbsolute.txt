@@ -1,0 +1,6 @@
+C:\Projects\tests\Sqlink_\test_isolated\obj\Debug\net8.0\IsolatedAddStockTest.csproj.AssemblyReference.cache
+C:\Projects\tests\Sqlink_\test_isolated\obj\Debug\net8.0\IsolatedAddStockTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\tests\Sqlink_\test_isolated\obj\Debug\net8.0\IsolatedAddStockTest.AssemblyInfoInputs.cache
+C:\Projects\tests\Sqlink_\test_isolated\obj\Debug\net8.0\IsolatedAddStockTest.AssemblyInfo.cs
+C:\Projects\tests\Sqlink_\test_isolated\obj\Debug\net8.0\IsolatedAddStockTest.csproj.CoreCompileInputs.cache
+C:\Projects\tests\Sqlink_\test_isolated\obj\Debug\net8.0\IsolatedAddStockTest.sourcelink.json

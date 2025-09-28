@@ -96,6 +96,7 @@ public class ProductRepository : IProductRepository
 
     public Task UpdateAsync(Product product, CancellationToken cancellationToken = default)
     {
+        _context.Entry(product).State = EntityState.Modified;
         _context.Products.Update(product);
         return Task.CompletedTask;
     }

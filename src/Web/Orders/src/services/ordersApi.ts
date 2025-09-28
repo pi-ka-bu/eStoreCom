@@ -11,9 +11,15 @@ import {
   ApiError,
 } from '@/types';
 
-const API_BASE_URL = process.env.REACT_APP_ORDERS_API_URL || 'https://localhost:7002/api';
+const API_BASE_URL = process.env.REACT_APP_ORDERS_API_URL || 'https://localhost:7002/api/v1';
+
+// Debug: Log the actual API_BASE_URL being used
+console.log(' [DEBUG] API_BASE_URL:', API_BASE_URL);
 
 const createApiInstance = (): AxiosInstance => {
+  // Debug: Log when axios instance is created
+  console.log(' [DEBUG] Creating axios instance with baseURL:', API_BASE_URL);
+  
   const instance = axios.create({
     baseURL: API_BASE_URL,
     timeout: 30000,
@@ -32,7 +38,8 @@ const createApiInstance = (): AxiosInstance => {
         config.headers.Authorization = `Bearer ${token}`;
       }
       
-      console.log(`🚀 Orders API Request: ${config.method?.toUpperCase()} ${config.url}`);
+      const fullUrl = `${config.baseURL}${config.url}`;
+      console.log(`🚀 Orders API Request: ${config.method?.toUpperCase()} ${fullUrl}`);
       return config;
     },
     (error) => {
@@ -64,12 +71,30 @@ const createApiInstance = (): AxiosInstance => {
 
 const api = createApiInstance();
 
+// Debug: Log when the API instance is exported
+console.log('🔍 [DEBUG] Orders API instance created and exported');
+
 export class OrdersApiService {
 
   async getOrders(customerId?: string): Promise<Order[]> {
     const params = customerId ? { customerId } : {};
-    const response = await api.get<Order[]>('/orders', { params });
-    return response.data;
+    const response = await api.get<any>('/orders', { params });
+    
+    // Handle paginated response: extract items array from response
+    if (response.data && response.data.items && Array.isArray(response.data.items)) {
+      console.log('🔍 [DEBUG] Extracting items from paginated response:', response.data.items);
+      return response.data.items;
+    }
+    
+    // Fallback: if response is already an array (direct response)
+    if (Array.isArray(response.data)) {
+      console.log('🔍 [DEBUG] Using direct array response:', response.data);
+      return response.data;
+    }
+    
+    // Error case: neither wrapped nor array
+    console.error('❌ [ERROR] Unexpected API response structure:', response.data);
+    return [];
   }
 
   async getOrder(id: number): Promise<Order> {
@@ -78,13 +103,43 @@ export class OrdersApiService {
   }
 
   async getOrdersByCustomer(customerId: string): Promise<Order[]> {
-    const response = await api.get<Order[]>(`/orders/customer/${customerId}`);
-    return response.data;
+    const response = await api.get<any>(`/orders/customer/${customerId}`);
+    
+    // Handle paginated response: extract items array from response
+    if (response.data && response.data.items && Array.isArray(response.data.items)) {
+      console.log('🔍 [DEBUG] Extracting items from paginated response (customer):', response.data.items);
+      return response.data.items;
+    }
+    
+    // Fallback: if response is already an array (direct response)
+    if (Array.isArray(response.data)) {
+      console.log('🔍 [DEBUG] Using direct array response (customer):', response.data);
+      return response.data;
+    }
+    
+    // Error case: neither wrapped nor array
+    console.error('❌ [ERROR] Unexpected API response structure (customer):', response.data);
+    return [];
   }
 
   async getOrdersByStatus(status: OrderStatus): Promise<Order[]> {
-    const response = await api.get<Order[]>(`/orders/status/${status}`);
-    return response.data;
+    const response = await api.get<any>(`/orders/status/${status}`);
+    
+    // Handle paginated response: extract items array from response
+    if (response.data && response.data.items && Array.isArray(response.data.items)) {
+      console.log('🔍 [DEBUG] Extracting items from paginated response (status):', response.data.items);
+      return response.data.items;
+    }
+    
+    // Fallback: if response is already an array (direct response)
+    if (Array.isArray(response.data)) {
+      console.log('🔍 [DEBUG] Using direct array response (status):', response.data);
+      return response.data;
+    }
+    
+    // Error case: neither wrapped nor array
+    console.error('❌ [ERROR] Unexpected API response structure (status):', response.data);
+    return [];
   }
 
   async createOrder(order: CreateOrderRequest): Promise<Order> {

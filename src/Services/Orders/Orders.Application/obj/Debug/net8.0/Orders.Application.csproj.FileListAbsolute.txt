@@ -13,3 +13,4 @@ C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Application\obj\Debug\net8.
 C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Application\obj\Debug\net8.0\refint\Orders.Application.dll
 C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Application\obj\Debug\net8.0\Orders.Application.pdb
 C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Application\obj\Debug\net8.0\ref\Orders.Application.dll
+C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Application\obj\Debug\net8.0\Orders.Application.sourcelink.json

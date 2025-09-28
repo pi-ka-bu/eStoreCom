@@ -10,3 +10,4 @@ C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Domain\obj\Debug\net8.0\Ord
 C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Domain\obj\Debug\net8.0\refint\Orders.Domain.dll
 C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Domain\obj\Debug\net8.0\Orders.Domain.pdb
 C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Domain\obj\Debug\net8.0\ref\Orders.Domain.dll
+C:\Projects\tests\Sqlink_\src\Services\Orders\Orders.Domain\obj\Debug\net8.0\Orders.Domain.sourcelink.json

@@ -418,7 +418,7 @@ const ProductList: React.FC<ProductListProps> = ({
                           e.stopPropagation();
                           handleAddToCart(product);
                         }}
-                        disabled={!product.isInStock}
+                        disabled={!(product.quantity > 0)}
                       >
                         Add to Cart
                       </Button>

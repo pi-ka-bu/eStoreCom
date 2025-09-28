@@ -1,0 +1,6 @@
+C:\Projects\tests\Sqlink_\obj\Debug\net8.0\SimpleAddStockTest.csproj.AssemblyReference.cache
+C:\Projects\tests\Sqlink_\obj\Debug\net8.0\SimpleAddStockTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\tests\Sqlink_\obj\Debug\net8.0\SimpleAddStockTest.AssemblyInfoInputs.cache
+C:\Projects\tests\Sqlink_\obj\Debug\net8.0\SimpleAddStockTest.AssemblyInfo.cs
+C:\Projects\tests\Sqlink_\obj\Debug\net8.0\SimpleAddStockTest.csproj.CoreCompileInputs.cache
+C:\Projects\tests\Sqlink_\obj\Debug\net8.0\SimpleAddStockTest.sourcelink.json
